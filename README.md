@@ -64,6 +64,9 @@ An early-stage project exploring a unified workspace for everyday developer util
   <a href="https://github.com/vaibhavninama">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/vaibhav-ninama-303b11389/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn" />
+  </a>
 </p>
 
 ---
