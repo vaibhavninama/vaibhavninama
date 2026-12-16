@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Vaibhav Ninama — Frontend Developer</title>
+  <desc id="desc">Dark navy developer banner with violet and cyan gradients and abstract code-inspired shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d1b"/><stop offset=".55" stop-color="#11152b"/><stop offset="1" stop-color="#101f35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7c3aed" stop-opacity=".34"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#94a3b8" stroke-opacity=".08" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1020" cy="55" r="290" fill="url(#glow)"/>
+  <path d="M850 -30L1110 320M1010 -30L1270 320" stroke="#22d3ee" stroke-opacity=".12" stroke-width="2"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8">
+    <path d="M895 116l-34 28 34 28M1035 116l34 28-34 28M982 101l-28 88"/>
+    <rect x="900" y="72" width="190" height="144" rx="18" stroke-opacity=".32"/>
+  </g>
+  <circle cx="900" cy="72" r="4" fill="#8b5cf6"/><circle cx="1090" cy="216" r="4" fill="#22d3ee"/>
+  <text x="82" y="105" fill="#a5b4fc" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="5">HELLO, I'M</text>
+  <text x="78" y="170" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Vaibhav Ninama</text>
+  <rect x="82" y="194" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="82" y="238" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="23">Frontend Developer</text>
+  <text x="82" y="274" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="1">BUILDING INTERACTIVE EXPERIENCES WITH REACT</text>
+</svg>
